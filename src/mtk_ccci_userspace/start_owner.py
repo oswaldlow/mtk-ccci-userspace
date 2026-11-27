@@ -42,8 +42,8 @@ def validate_write_root(path, protected):
 def preflight():
     if os.geteuid() != 0:
         raise RuntimeError("modem owner requires root")
-    if os.environ.get("MTK_CCCI_BOARD") != "qqcandy":
-        raise RuntimeError("only the explicitly selected qqcandy profile is supported")
+    if os.environ.get("MTK_CCCI_BOARD") not in ("qqcandy", "yuechu"):
+        raise RuntimeError("only the explicitly selected qqcandy or yuechu profile is supported")
     expected_release = os.environ.get("MTK_CCCI_EXPECTED_KERNEL", "")
     expected_notes = os.environ.get("MTK_CCCI_EXPECTED_NOTES_SHA256", "")
     if not expected_release or len(expected_notes) != 64:

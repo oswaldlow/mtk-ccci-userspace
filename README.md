@@ -48,7 +48,7 @@ The owner uses environment variables instead of hard-coded private paths:
 - `MTK_CCCI_VENDOR_ETC_ROOT`
 - `MTK_CCCI_PRIVATE_ROOT`
 - `MTK_CCCI_PROPERTY_TABLE`
-- `MTK_CCCI_BOARD` (currently only `qqcandy`)
+- `MTK_CCCI_BOARD` (`qqcandy` or `yuechu`)
 - `MTK_CCCI_EXPECTED_KERNEL`
 - `MTK_CCCI_EXPECTED_NOTES_SHA256`
 - `MTK_CCCI_ENABLE_MDLOG` (disabled by default)
